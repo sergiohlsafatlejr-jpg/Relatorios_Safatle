@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body { margin: 0; }
+.slide-container { width: 1280px; min-height: 720px; box-sizing: border-box; background: #F7FAFC; font-family: 'Inter', sans-serif; color: #263238; position: relative; margin-top: -1px; }
+.slide-container .header { height: 82px; background: #0B1F3A; display: flex; align-items: center; }
+.slide-container .header-title { margin-left: 58px; color: #F7FAFC; font-size: 30px; font-weight: 800; letter-spacing: -.4px; }
+.slide-container .content { margin-left: 58px; margin-right: 58px; padding-top: 34px; display: grid; grid-template-columns: 500px 1fr; column-gap: 52px; align-items: start; }
+.slide-container .eyebrow { font-size: 14px; font-weight: 800; color: #0E6BA8; letter-spacing: 1.3px; text-transform: uppercase; }
+.slide-container .lead { margin-top: 12px; font-size: 25px; line-height: 1.25; color: #0B1F3A; font-weight: 800; letter-spacing: -.3px; }
+.slide-container .priority { margin-top: 30px; border-top: 6px solid #F2A900; min-height: 138px; }
+.slide-container .priority .value { padding-top: 18px; font-size: 48px; line-height: 1; color: #0B1F3A; font-weight: 800; letter-spacing: -1px; }
+.slide-container .priority .label { margin-top: 10px; font-size: 18px; line-height: 1.35; color: #263238; }
+.slide-container .sector { margin-top: 26px; border-top: 5px solid #0E6BA8; min-height: 116px; }
+.slide-container .sector .value { padding-top: 16px; font-size: 34px; color: #0B1F3A; font-weight: 800; }
+.slide-container .sector .label { margin-top: 8px; font-size: 17px; line-height: 1.35; color: #263238; }
+.slide-container .action { margin-top: 24px; background: #E9F2F8; min-height: 94px; display: flex; align-items: center; }
+.slide-container .action span { margin-left: 22px; margin-right: 22px; font-size: 19px; line-height: 1.32; color: #0B1F3A; font-weight: 800; }
+.slide-container .visual-area { padding-top: 2px; }
+.slide-container .visual-title { font-size: 16px; font-weight: 800; color: #62727B; letter-spacing: 1px; text-transform: uppercase; margin-left: 4px; }
+.slide-container img { margin-top: 16px; width: 610px; height: 392px; object-fit: contain; display: block; }
+.slide-container .callout-row { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; }
+.slide-container .callout { border-top: 5px solid #0E6BA8; min-height: 82px; }
+.slide-container .callout.amber { border-top-color: #F2A900; }
+.slide-container .callout .k { padding-top: 12px; font-size: 28px; font-weight: 800; color: #0B1F3A; }
+.slide-container .callout .v { margin-top: 5px; font-size: 14px; line-height: 1.25; color: #263238; }
+.slide-container .footer { position: absolute; left: 58px; right: 58px; bottom: 28px; border-top: 2px solid #D7E1EA; padding-top: 10px; font-size: 13px; color: #62727B; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="slide-container">
+  <div class="header"><div class="header-title">Convênio e setor indicam onde começar</div></div>
+  <div class="content">
+    <div>
+      <div class="eyebrow">Priorização operacional</div>
+      <div class="lead">O plano deve começar onde a perda é mais concentrada e a rotina pode ser padronizada rapidamente.</div>
+      <div class="priority">
+        <div class="value">69,17%</div>
+        <div class="label">do recorte está concentrado no <strong>Ipasgo</strong>, equivalente a <strong>R$ 1,81 milhão</strong> em falhas documentais e de autorização.</div>
+      </div>
+      <div class="sector">
+        <div class="value">R$ 903 mil</div>
+        <div class="label"><strong>Box Quimioterapia</strong> é o setor de maior impacto, seguido por Salão Quimioterapia Feminino, Hospital do Coração de Goiás e Ambulatório Oncológico.</div>
+      </div>
+      <div class="action"><span>Recomendação: iniciar checklists por convênio e treinamento dirigido nos setores com maior valor glosado.</span></div>
+    </div>
+    <div class="visual-area">
+      <div class="visual-title">Categorias que devem ser bloqueadas no pré-faturamento</div>
+      <img src="/home/ubuntu/relatorio_glosas/graficos/02_categorias_gerenciais.png" alt="Categorias gerenciais de glosas" />
+      <div class="callout-row">
+        <div class="callout"><div class="k">Ipasgo</div><div class="v">primeiro convênio para checklist específico e validação de guia.</div></div>
+        <div class="callout amber"><div class="k">Quimio</div><div class="v">primeira frente de treinamento e conferência documental.</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Fonte: análise da base GLOSASBIHEMOALBOR.xls.xlsx</span><span>Prioridade: convênio + setor + motivo</span></div>
+</div>
+</body>
+</html>

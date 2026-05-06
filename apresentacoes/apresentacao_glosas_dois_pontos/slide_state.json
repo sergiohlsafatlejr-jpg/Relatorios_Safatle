@@ -1,0 +1,108 @@
+{
+  "project_info": {
+    "title": "Dois pontos prioritários para reduzir glosas",
+    "created": 1777986869.386554,
+    "last_updated": 1777987094.2706487,
+    "total_slides": 8
+  },
+  "slides": [
+    {
+      "id": "cover",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "concentracao",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "ponto_1",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "acoes_cobranca",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "ponto_2",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "acoes_documentais",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "impacto",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "plano_90_dias",
+      "state": "edited",
+      "pageNum": 8
+    }
+  ],
+  "outline": [
+    {
+      "id": "cover",
+      "title": "Dois pontos prioritários para reduzir glosas",
+      "summary": "Capa com título, subtítulo e identificação da análise.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "concentracao",
+      "title": "A glosa está concentrada",
+      "summary": "Contextualiza o tamanho do problema e a concentração nos maiores motivos e convênios.",
+      "image_plan": "/home/ubuntu/relatorio_glosas/graficos/01_top_motivos_glosa.png - The slide discusses the top 10 reasons for glosas and their concentration, which is directly visualized in Image 1.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "ponto_1",
+      "title": "Ponto 1: corrigir divergências de cobrança",
+      "summary": "Apresenta o motivo 1705 como principal causa e explica o foco em tabela, valor, quantidade, pacote e código.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "acoes_cobranca",
+      "title": "Como reduzir falhas de cobrança",
+      "summary": "Mostra as ações práticas para reduzir divergências de cobrança antes do envio da conta.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "ponto_2",
+      "title": "Ponto 2: eliminar falhas documentais e de autorização",
+      "summary": "Apresenta documentação e autorização como segunda frente prioritária, com foco em Ipasgo e documentos obrigatórios.",
+      "image_plan": "/home/ubuntu/relatorio_glosas/graficos/02_categorias_gerenciais.png - The slide discusses eliminating documentary and authorization failures, and Image 2 shows 'Documentação / comprovação' and 'Autorização / guia / senha' as significant categories of glosas.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "acoes_documentais",
+      "title": "Como reduzir falhas documentais",
+      "summary": "Mostra checklist, alertas e controles recomendados para guia, senha, assinatura, relatório e autorização.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "impacto",
+      "title": "Impacto esperado",
+      "summary": "Simula o efeito financeiro de reduzir 20% dos dez maiores motivos de glosa.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "plano_90_dias",
+      "title": "Plano de execução em 90 dias",
+      "summary": "Organiza a execução em três ciclos de 30 dias com prioridades por convênio, setor e motivo.",
+      "image_plan": "",
+      "slide_template_key": ""
+    }
+  ]
+}

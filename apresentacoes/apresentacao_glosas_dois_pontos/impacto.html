@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #F7FAFC; }
+    .slide-container { width: 1280px; min-height: 720px; background: #F7FAFC; color: #243447; }
+    .inner { min-height: 720px; padding-top: 48px; padding-left: 64px; padding-right: 64px; }
+    .topline { width: 100%; height: 6px; background: linear-gradient(90deg, #0E6BA8 0%, #F2A900 42%, #DDEAF2 42%, #DDEAF2 100%); }
+    h1 { color: #0B1F3A; font-size: 34px; line-height: 1.15; font-weight: 800; margin-top: 22px; }
+    .subtitle { font-size: 18px; color: #4A5A68; margin-top: 10px; max-width: 900px; line-height: 1.35; }
+    .layout { display: grid; grid-template-columns: 500px 1fr; gap: 54px; margin-top: 44px; align-items: start; }
+    .hypothesis { border-top: 4px solid #0E6BA8; padding-top: 24px; min-height: 360px; }
+    .tag { font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: #0E6BA8; font-weight: 800; }
+    .money { font-size: 62px; line-height: 1; color: #0B1F3A; font-weight: 800; margin-top: 28px; }
+    .money-caption { font-size: 20px; line-height: 1.35; margin-top: 18px; color: #243447; max-width: 440px; }
+    .note { margin-top: 32px; font-size: 16px; line-height: 1.45; color: #4A5A68; max-width: 450px; }
+    .comparison { border-top: 4px solid #F2A900; padding-top: 24px; min-height: 360px; }
+    .before-after { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; margin-top: 28px; }
+    .block { min-height: 180px; border-top: 2px solid #DDEAF2; padding-top: 18px; }
+    .block strong { display: block; color: #0B1F3A; font-size: 18px; margin-bottom: 16px; }
+    .percent { font-size: 56px; line-height: 1; font-weight: 800; color: #0B1F3A; }
+    .projected .percent { color: #A36B00; }
+    .block span { display: block; font-size: 15px; color: #4A5A68; line-height: 1.35; margin-top: 14px; }
+    .action { margin-top: 38px; border-top: 2px solid #0E6BA8; padding-top: 18px; font-size: 19px; line-height: 1.42; color: #243447; }
+    .action b { color: #0B1F3A; }
+    .footer { margin-top: 40px; font-size: 13px; color: #62717E; border-top: 1px solid #DDEAF2; padding-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="slide-container">
+    <div class="inner">
+      <div class="topline"></div>
+      <h1>Impacto esperado</h1>
+      <div class="subtitle">A redução focada nos maiores motivos gera efeito financeiro relevante sem depender de atacar todas as causas simultaneamente.</div>
+      <div class="layout">
+        <div class="hypothesis">
+          <div class="tag">Hipótese de melhoria</div>
+          <div class="money">R$ 1,27 mi</div>
+          <div class="money-caption">de economia potencial ao reduzir em <strong>20%</strong> os dez maiores motivos de glosa.</div>
+          <div class="note">A simulação mantém o valor cobrado constante e considera queda apenas nas causas de maior concentração financeira.</div>
+        </div>
+        <div class="comparison">
+          <div class="tag">Efeito no percentual geral</div>
+          <div class="before-after">
+            <div class="block">
+              <strong>Situação atual</strong>
+              <div class="percent">46,86%</div>
+              <span>glosa sobre o valor total cobrado na base analisada.</span>
+            </div>
+            <div class="block projected">
+              <strong>Cenário projetado</strong>
+              <div class="percent">39,42%</div>
+              <span>glosa estimada após redução de 20% nos dez maiores motivos.</span>
+            </div>
+          </div>
+          <div class="action"><b>Prioridade:</b> iniciar por pré-auditoria de cobrança e checklist documental/autorização, acompanhando resultado por convênio, motivo, setor e item.</div>
+        </div>
+      </div>
+      <div class="footer">Fonte: base GLOSASBIHEMOALBOR.xls.xlsx, análise de glosas em 05/05/2026.</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #F7FAFC; }
+    .slide-container { width: 1280px; min-height: 720px; background: linear-gradient(135deg, #F7FAFC 0%, #EEF5FA 100%); color: #243447; display: flex; }
+    .content { width: 78%; min-height: 720px; padding: 78px 72px 56px 78px; display: flex; flex-direction: column; justify-content: space-between; }
+    .eyebrow { font-size: 17px; letter-spacing: 0.16em; text-transform: uppercase; color: #0E6BA8; font-weight: 800; }
+    h1 { font-size: 58px; line-height: 1.03; color: #0B1F3A; font-weight: 800; max-width: 790px; margin-top: 36px; }
+    .subtitle { font-size: 27px; line-height: 1.32; color: #243447; max-width: 760px; margin-top: 28px; font-weight: 500; }
+    .meta { display: grid; grid-template-columns: 1.3fr 1fr; gap: 30px; border-top: 3px solid #0E6BA8; padding-top: 24px; max-width: 860px; }
+    .meta div { font-size: 16px; line-height: 1.5; color: #243447; }
+    .meta strong { display: block; color: #0B1F3A; font-size: 18px; margin-bottom: 4px; }
+    .side { width: 22%; min-height: 720px; background: #0B1F3A; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 22px; }
+    .bar { width: 118px; height: 18px; background: #F2A900; }
+    .bar.small { width: 72px; background: #0E6BA8; }
+    .bar.mid { width: 160px; background: #F7FAFC; }
+    .diagnostic { width: 170px; min-height: 170px; border: 2px solid #F7FAFC; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 20px; }
+    .cell { background: rgba(247,250,252,0.22); min-height: 30px; }
+    .cell.hot { background: #F2A900; }
+  </style>
+</head>
+<body>
+  <div class="slide-container">
+    <div class="content">
+      <div>
+        <div class="eyebrow">Análise executiva de glosas</div>
+        <h1>Dois pontos prioritários para reduzir glosas</h1>
+        <div class="subtitle">Foco em cobrança correta e controle documental para diminuir falhas antes do envio da conta.</div>
+      </div>
+      <div class="meta">
+        <div><strong>Base analisada</strong>GLOSASBIHEMOALBOR.xls.xlsx</div>
+        <div><strong>Preparado por</strong>Manus AI · 05/05/2026</div>
+      </div>
+    </div>
+    <div class="side">
+      <div class="bar"></div>
+      <div class="diagnostic">
+        <div class="cell"></div><div class="cell hot"></div><div class="cell"></div>
+        <div class="cell hot"></div><div class="cell"></div><div class="cell"></div>
+        <div class="cell"></div><div class="cell"></div><div class="cell hot"></div>
+      </div>
+      <div class="bar mid"></div>
+      <div class="bar small"></div>
+    </div>
+  </div>
+</body>
+</html>

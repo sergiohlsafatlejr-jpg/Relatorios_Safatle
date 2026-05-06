@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #F7FAFC; }
+    .slide-container { width: 1280px; min-height: 720px; background: #F7FAFC; color: #243447; }
+    .inner { padding-top: 48px; padding-left: 64px; padding-right: 64px; min-height: 720px; }
+    .topline { width: 100%; height: 6px; background: linear-gradient(90deg, #0E6BA8 0%, #F2A900 38%, #DDEAF2 38%, #DDEAF2 100%); }
+    h1 { color: #0B1F3A; font-size: 34px; line-height: 1.15; font-weight: 800; margin-top: 22px; }
+    .main { display: grid; grid-template-columns: 420px 1fr; gap: 46px; margin-top: 42px; align-items: center; }
+    .big-number { border-top: 4px solid #F2A900; padding-top: 24px; min-height: 220px; }
+    .big-number .value { color: #0B1F3A; font-size: 58px; line-height: 1; font-weight: 800; }
+    .big-number .caption { margin-top: 16px; font-size: 19px; line-height: 1.35; color: #243447; }
+    .diagnosis { border-top: 4px solid #0E6BA8; padding-top: 24px; min-height: 220px; }
+    .diagnosis .code { font-size: 28px; color: #0B1F3A; font-weight: 800; }
+    .diagnosis p { font-size: 19px; line-height: 1.5; margin-top: 18px; max-width: 650px; }
+    .cause-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 44px; }
+    .cause { border-top: 2px solid #DDEAF2; padding-top: 15px; min-height: 112px; }
+    .cause strong { display: block; color: #0E6BA8; font-size: 17px; margin-bottom: 10px; }
+    .cause span { font-size: 15px; line-height: 1.4; color: #243447; }
+    .footer { margin-top: 34px; font-size: 13px; color: #62717E; border-top: 1px solid #DDEAF2; padding-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="slide-container">
+    <div class="inner">
+      <div class="topline"></div>
+      <h1>Ponto 1: corrigir divergências de cobrança</h1>
+      <div class="main">
+        <div class="big-number">
+          <div class="value">R$ 2,10 mi</div>
+          <div class="caption">glosados no motivo <strong>1705 - Valor apresentado a maior</strong>.</div>
+        </div>
+        <div class="diagnosis">
+          <div class="code">26,25% da glosa total</div>
+          <p>O maior ponto de melhoria está em impedir que contas sejam enviadas com valor, quantidade, código ou regra contratual divergente do que o convênio reconhece.</p>
+        </div>
+      </div>
+      <div class="cause-grid">
+        <div class="cause"><strong>Tabela</strong><span>Valor unitário fora da tabela contratual vigente.</span></div>
+        <div class="cause"><strong>Quantidade</strong><span>Cobrança acima do limite ou sem lastro assistencial.</span></div>
+        <div class="cause"><strong>Pacote</strong><span>Item cobrado fora da regra de pacote acordada.</span></div>
+        <div class="cause"><strong>Código</strong><span>Divergência entre código faturado e código aceito pelo convênio.</span></div>
+      </div>
+      <div class="footer">Fonte: base GLOSASBIHEMOALBOR.xls.xlsx, análise de glosas em 05/05/2026.</div>
+    </div>
+  </div>
+</body>
+</html>

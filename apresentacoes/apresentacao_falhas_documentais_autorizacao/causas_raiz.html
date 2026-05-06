@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body { margin: 0; }
+.slide-container { width: 1280px; min-height: 720px; box-sizing: border-box; background: #F7FAFC; font-family: 'Inter', sans-serif; color: #263238; position: relative; margin-top: -1px; }
+.slide-container .header { height: 82px; background: #0B1F3A; display: flex; align-items: center; }
+.slide-container .header-title { margin-left: 58px; color: #F7FAFC; font-size: 30px; font-weight: 800; letter-spacing: -.4px; }
+.slide-container .content { margin-left: 58px; margin-right: 58px; padding-top: 24px; }
+.slide-container .lead { font-size: 22px; line-height: 1.32; color: #0B1F3A; font-weight: 700; max-width: 1090px; }
+.slide-container .lead strong { color: #B67A00; }
+.slide-container .rank { margin-top: 18px; display: grid; grid-template-columns: 1fr; row-gap: 18px; }
+.slide-container .row { display: grid; grid-template-columns: 58px 390px 188px 1fr; column-gap: 22px; align-items: center; min-height: 59px; border-top: 2px solid #D7E1EA; }
+.slide-container .idx { font-size: 28px; font-weight: 800; color: #F2A900; }
+.slide-container .cause { font-size: 19px; line-height: 1.18; font-weight: 800; color: #0B1F3A; }
+.slide-container .value { font-size: 24px; font-weight: 800; color: #0E6BA8; text-align: right; }
+.slide-container .bar-bg { width: 420px; height: 16px; background: #D7E1EA; }
+.slide-container .bar { height: 16px; background: #0E6BA8; }
+.slide-container .bar.amber { background: #F2A900; }
+.slide-container .w1 { width: 420px; }
+.slide-container .w2 { width: 374px; }
+.slide-container .w3 { width: 356px; }
+.slide-container .w4 { width: 348px; }
+.slide-container .w5 { width: 233px; }
+.slide-container .interpretation { margin-top: 8px; min-height: 92px; background: #E9F2F8; border-top: 5px solid #F2A900; display: flex; align-items: center; }
+.slide-container .interpretation .text { margin-left: 28px; margin-right: 32px; font-size: 21px; line-height: 1.32; font-weight: 800; color: #0B1F3A; }
+.slide-container .footer { position: absolute; left: 58px; right: 58px; bottom: 28px; border-top: 2px solid #D7E1EA; padding-top: 10px; font-size: 13px; color: #62727B; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="slide-container">
+  <div class="header"><div class="header-title">Cinco causas explicam a maior parte do risco</div></div>
+  <div class="content">
+    <div class="lead">Os maiores grupos de falha são evitáveis com <strong>barreiras de pré-faturamento</strong>, checklist por convênio e validação documental antes do envio da conta.</div>
+    <div class="rank">
+      <div class="row">
+        <div class="idx">01</div>
+        <div class="cause">Documentação incompleta, incorreta ou ausente</div>
+        <div class="value">R$ 552,30 mil</div>
+        <div class="bar-bg"><div class="bar amber w1"></div></div>
+      </div>
+      <div class="row">
+        <div class="idx">02</div>
+        <div class="cause">Controle de validade de guia</div>
+        <div class="value">R$ 492,06 mil</div>
+        <div class="bar-bg"><div class="bar w2"></div></div>
+      </div>
+      <div class="row">
+        <div class="idx">03</div>
+        <div class="cause">Assinatura, carimbo ou aceite ausente</div>
+        <div class="value">R$ 468,34 mil</div>
+        <div class="bar-bg"><div class="bar w3"></div></div>
+      </div>
+      <div class="row">
+        <div class="idx">04</div>
+        <div class="cause">Relatório técnico ou auditoria não anexado</div>
+        <div class="value">R$ 457,55 mil</div>
+        <div class="bar-bg"><div class="bar w4"></div></div>
+      </div>
+      <div class="row">
+        <div class="idx">05</div>
+        <div class="cause">Autorização assistencial insuficiente ou negada</div>
+        <div class="value">R$ 306,19 mil</div>
+        <div class="bar-bg"><div class="bar w5"></div></div>
+      </div>
+    </div>
+    <div class="interpretation"><div class="text">Prioridade operacional: bloquear conta com guia vencida, anexo obrigatório ausente, assinatura pendente ou divergência entre autorização e procedimento cobrado.</div></div>
+  </div>
+  <div class="footer"><span>Fonte: relatório detalhado de falhas documentais e de autorização</span><

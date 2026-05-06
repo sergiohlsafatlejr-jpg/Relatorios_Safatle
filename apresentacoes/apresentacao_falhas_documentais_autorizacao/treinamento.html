@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body { margin: 0; }
+.slide-container { width: 1280px; min-height: 720px; box-sizing: border-box; background: #F7FAFC; font-family: 'Inter', sans-serif; color: #263238; position: relative; }
+.slide-container .header { height: 82px; background: #0B1F3A; display: flex; align-items: center; }
+.slide-container .header-title { margin-left: 58px; color: #F7FAFC; font-size: 30px; font-weight: 800; letter-spacing: -.4px; }
+.slide-container .content { margin-left: 58px; margin-right: 58px; padding-top: 34px; }
+.slide-container .lead { font-size: 22px; line-height: 1.3; color: #0B1F3A; font-weight: 700; max-width: 1040px; }
+/* reduced spacing to lower total height */
+.slide-container .grid { margin-top: 20px; display: grid; grid-template-columns: 735px 1fr; column-gap: 54px; }
+.slide-container .section-label { font-size: 14px; font-weight: 800; color: #0E6BA8; letter-spacing: 1.2px; text-transform: uppercase; }
+.slide-container .training-list { margin-top: 14px; }
+.slide-container .module { min-height: 67px; border-top: 2px solid #D7E1EA; display: grid; grid-template-columns: 58px 1fr; align-items: center; }
+.slide-container .module-number { width: 38px; height: 38px; background: #0E6BA8; color: #F7FAFC; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 800; }
+.slide-container .module:nth-child(even) .module-number { background: #F2A900; color: #0B1F3A; }
+.slide-container .module-title { font-size: 19px; font-weight: 800; color: #0B1F3A; }
+.slide-container .module-desc { margin-top: 4px; font-size: 14px; line-height: 1.3; color: #263238; }
+/* allow a smaller side column */
+.slide-container .side { border-top: 6px solid #F2A900; min-height: 300px; }
+.slide-container .side-title { padding-top: 18px; font-size: 24px; line-height: 1.15; color: #0B1F3A; font-weight: 800; }
+.slide-container .target { margin-top: 18px; display: grid; grid-template-columns: 86px 1fr; column-gap: 16px; align-items: center; }
+.slide-container .target-code { background: #E9F2F8; color: #0B1F3A; font-size: 18px; font-weight: 800; text-align: center; min-height: 34px; display: flex; align-items: center; justify-content: center; }
+.slide-container .target-text { font-size: 14px; line-height: 1.22; color: #263238; }
+.slide-container .metric-box { margin-top: 24px; background: #0B1F3A; min-height: 94px; display: flex; flex-direction: column; justify-content: center; }
+.slide-container .metric-box .metric-main { margin-left: 22px; margin-right: 22px; color: #F7FAFC; font-size: 22px; font-weight: 800; line-height: 1.2; }
+.slide-container .metric-box .metric-sub { margin-left: 22px; margin-right: 22px; margin-top: 6px; color: #D7E1EA; font-size: 14px; line-height: 1.25; }
+/* reduced bottom spacing */
+.slide-container .bottom-message { margin-top: 18px; min-height: 40px; background: #E9F2F8; border-top: 4px solid #0E6BA8; display: flex; align-items: center; }
+.slide-container .bottom-message span { margin-left: 24px; margin-right: 24px; font-size: 20px; line-height: 1.3; color: #0B1F3A; font-weight: 800; }
+.slide-container .footer { position: absolute; left: 58px; right: 58px; bottom: 26px; border-top: 2px solid #D7E1EA; padding-top: 9px; font-size: 13px; color: #62727B; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="slide-container">
+  <div class="header"><div class="header-title">Treinamento deve usar casos reais</div></div>
+  <div class="content">
+    <div class="lead">A capacitação deve partir dos motivos que mais geram perda financeira, usando contas reais para transformar erro recorrente em rotina padronizada.</div>
+    <div class="grid">
+      <div>
+        <div class="section-label">Módulos recomendados de capacitação</div>
+        <div class="training-list">
+          <div class="module"><div class="module-number">1</div><div><div class="module-title">Guia, senha e autorização</div><div class="module-desc">Conferir validade, senha liberada, data autorizada e compatibilidade entre procedimento realizado e procedimento autorizado.</div></div></div>
+          <div class="module"><div class="module-number">2</div><div><div class="module-title">Documentos obrigatórios por convênio</div><div class="module-desc">Aplicar checklist específico para Ipasgo, Unimed Goiânia, Geap, Correios e Cassi antes do fechamento da conta.</div></div></div>
+          <div class="module"><div class="module-number">3</div><div><div class="module-title">Relatório técnico e evidência clínica</div><div class="module-desc">Validar laudos, relatórios de auditoria, justificativas clínicas e compatibilidade com material, medicamento ou procedimento cobrado.</div></div></div>
+          <div class="module"><div class="module-number">4</div><div><div class="module-title">Assinatura, carimbo e habilitação</div><div class="module-desc">Garantir aceite do paciente/responsável, identificação do credenciado e documentação formal de execução do atendimento.</div></div></div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="section-label" style="padding-top: 0;">Indicadores de aprendizagem</div>
+        <div class="side-title">Medir evolução pelos motivos mais recorrentes</div>
+        <div class="target"><div class="target-code">3052</div><div class="target-text">Documentação incompleta, incorreta ou ausente.</div></div>
+        <div class="target"><div class="target-code">1321</div><div class="target-text">Validade da guia expirada.</div></div>
+        <!-- removed two less critical targets to reduce total height -->
+        <div class="target"><div class="target-code">1402</div><div class="target-text">Procedimento não autorizado.</div></div>
+        <div class="metric-box"><div class="metric-main">Meta de aprendizagem</div><div class="metric-sub">Reduzir reincidência mensal desses motivos e elevar a conformidade no checklist de pré-faturamento.</div></div>
+      </div>
+    </div>
+    <div class="bottom-message"><span>Treinar com exemplos reais reduz a distância entre regra do convênio, rotina assistencial e faturamento correto.</span></div>
+  </div>
+  <div class="footer"><span>Fonte: relatório detalhado de falhas documentais e de autorização</span><span>Capacitação operacional orientada por motivo de glosa</span></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #F7FAFC; }
+    .slide-container { width: 1280px; min-height: 720px; background: #F7FAFC; color: #243447; }
+    .inner { min-height: 720px; padding-top: 48px; padding-left: 48px; padding-right: 48px; }
+    .topline { width: 100%; height: 6px; background: linear-gradient(90deg, #0E6BA8 0%, #F2A900 38%, #DDEAF2 38%, #DDEAF2 100%); }
+    h1 { color: #0B1F3A; font-size: 34px; line-height: 1.15; font-weight: 800; margin-top: 22px; }
+    .subtitle { font-size: 18px; line-height: 1.42; color: #4A5A68; margin-top: 10px; max-width: 960px; }
+    .layout { display: grid; grid-template-columns: 370px 1fr; gap: 42px; margin-top: 18px; align-items: start; }
+    .principle { border-top: 4px solid #F2A900; padding-top: 22px; min-height: 320px; }
+    .principle .label { color: #A36B00; font-size: 15px; letter-spacing: 0.11em; text-transform: uppercase; font-weight: 800; }
+    .principle .headline { color: #0B1F3A; font-size: 32px; line-height: 1.12; font-weight: 800; margin-top: 18px; }
+    .principle p { font-size: 18px; line-height: 1.48; margin-top: 18px; }
+    .controls { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 34px; margin-top: 0; }
+    .control { border-top: 2px solid #0E6BA8; padding-top: 10px; min-height: 100px; }
+    .control:nth-child(5) { grid-column: span 2; border-top-color: #F2A900; min-height: 80px; }
+    .control .title { color: #0B1F3A; font-size: 19px; line-height: 1.25; font-weight: 800; }
+    .control .text { color: #243447; font-size: 15.5px; line-height: 1.42; margin-top: 8px; }
+    .target { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-top: 18px; border-top: 2px solid #DDEAF2; padding-top: 12px; }
+    .target-item strong { display: block; color: #0E6BA8; font-size: 16px; margin-bottom: 6px; }
+    .target-item span { font-size: 14px; line-height: 1.35; color: #243447; }
+    .footer { margin-top: 24px; font-size: 12px; color: #62717E; }
+  </style>
+</head>
+<body>
+  <div class="slide-container">
+    <div class="inner">
+      <div class="topline"></div>
+      <h1>Como reduzir falhas documentais</h1>
+      <div class="subtitle">A melhoria central é impedir o envio de contas sem evidência mínima de guia, autorização, assinatura, relatório e comprovação de execução.</div>
+
+      <div class="layout">
+        <div class="principle">
+          <div class="label">Controle preventivo</div>
+          <div class="headline">Checklist obrigatório por convênio e setor</div>
+          <p>Liberar faturamento só com documentos críticos completos, válidos e compatíveis.</p>
+          <p>Priorizar Ipasgo, internações, quimioterapia e hemoterapia.</p>
+        </div>
+
+        <div>
+          <div class="controls">
+            <div class="control">
+              <div class="title">Guia e senha válidas</div>
+              <div class="text">Conferir validade e alertar guias próximas do vencimento.</div>
+            </div>
+            <div class="control">
+              <div class="title">Autorização compatível</div>
+              <div class="text">Validar cobertura do procedimento, item, quantidade e período.</div>
+            </div>
+            <div class="control">
+              <div class="title">Assinatura e carimbo</div>
+              <div class="text">Bloquear envio quando assinatura ou carimbo estiverem ausentes.</div>
+            </div>
+            <div class="control">
+              <div class="title">Relatório técnico anexado</div>
+              <div class="text">Exigir relatório técnico quando o convênio solicitar comprovação.</div>
+            </div>
+            <div class="control">
+              <div class="title">Comprovação de execução</div>
+              <div class="text">Cruzar prescrição, administração e cobrança para medicamentos de alto custo.</div>
+            </div>
+          </div>
+
+          <div class="target">
+            <div class="target-item"><strong>Meta</strong><span>Reduzir 30% das glosas documentais em 120 dias.</span></div>
+            <div class="target-item"><strong>Prioridade</strong><span>Ipasgo, quimioterapia, internação e hemoterapia.</span></div>
+            <div class="target-item"><strong>Indicador</strong><span>Valor glosado por documentação e autorização sobre valor cobrado.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">Fonte: base GLOSASBIHEMOALBOR.xls.xlsx, análise de glosas em 05/05/2026.</div>
+    </div>
+  </div>
+</body>
+</html>

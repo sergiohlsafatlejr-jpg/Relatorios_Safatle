@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #F7FAFC; }
+    .slide-container { width: 1280px; min-height: 720px; background: #F7FAFC; color: #243447; }
+    .inner { padding-top: 46px; padding-left: 62px; padding-right: 62px; min-height: 720px; }
+    .topline { width: 100%; height: 6px; background: linear-gradient(90deg, #0E6BA8 0%, #F2A900 34%, #DDEAF2 34%, #DDEAF2 100%); }
+    h1 { color: #0B1F3A; font-size: 34px; line-height: 1.15; font-weight: 800; margin-top: 22px; }
+    .subtitle { font-size: 18px; color: #4A5A68; margin-top: 10px; max-width: 920px; }
+    .grid { display: grid; grid-template-columns: 390px 1fr; gap: 34px; margin-top: 30px; align-items: start; }
+    .metrics { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .metric { border-top: 2px solid #0E6BA8; padding-top: 14px; min-height: 96px; }
+    .metric.critical { border-top-color: #F2A900; }
+    .number { font-size: 38px; line-height: 1; font-weight: 800; color: #0B1F3A; }
+    .metric.critical .number { color: #A36B00; }
+    .label { font-size: 15px; line-height: 1.35; margin-top: 8px; color: #243447; }
+    .chart-wrap { min-height: 456px; border-top: 2px solid #DDEAF2; padding-top: 16px; }
+    img { width: 760px; height: 432px; object-fit: contain; display: block; }
+    .source { font-size: 12px; color: #62717E; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="slide-container">
+    <div class="inner">
+      <div class="topline"></div>
+      <h1>A glosa está concentrada</h1>
+      <div class="subtitle">Poucos motivos e poucos convênios explicam a maior parte da perda, permitindo uma intervenção focada.</div>
+      <div class="grid">
+        <div class="metrics">
+          <div class="metric critical">
+            <div class="number">R$ 7,99 mi</div>
+            <div class="label">valor total glosado na base analisada.</div>
+          </div>
+          <div class="metric">
+            <div class="number">46,86%</div>
+            <div class="label">percentual geral de glosa sobre o valor cobrado.</div>
+          </div>
+          <div class="metric">
+            <div class="number">79,44%</div>
+            <div class="label">da glosa está concentrada nos 10 maiores motivos.</div>
+          </div>
+          <div class="metric">
+            <div class="number">76,93%</div>
+            <div class="label">da glosa está em Unimed Goiânia e Ipasgo.</div>
+          </div>
+        </div>
+        <div class="chart-wrap">
+          <img src="/home/ubuntu/relatorio_glosas/graficos/01_top_motivos_glosa.png" alt="Top 10 motivos de glosa" />
+          <div class="source">Fonte: base GLOSASBIHEMOALBOR.xls.xlsx, análise de glosas em 05/05/2026.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

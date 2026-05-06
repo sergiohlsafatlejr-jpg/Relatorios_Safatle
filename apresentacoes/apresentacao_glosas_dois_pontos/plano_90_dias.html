@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #F7FAFC; }
+    .slide-container { width: 1280px; min-height: 720px; background: #F7FAFC; color: #243447; }
+    .inner { min-height: 720px; padding-top: 46px; padding-left: 64px; padding-right: 64px; }
+    .topline { width: 100%; height: 6px; background: linear-gradient(90deg, #0E6BA8 0%, #F2A900 36%, #DDEAF2 36%, #DDEAF2 100%); }
+    h1 { color: #0B1F3A; font-size: 34px; line-height: 1.15; font-weight: 800; margin-top: 22px; }
+    .subtitle { font-size: 18px; color: #4A5A68; margin-top: 10px; max-width: 930px; line-height: 1.38; }
+    .timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 38px; }
+    .phase { min-height: 285px; border-top: 4px solid #0E6BA8; padding-top: 18px; }
+    .phase:nth-child(2) { border-top-color: #F2A900; }
+    .phase:nth-child(3) { border-top-color: #0B1F3A; }
+    .days { font-size: 18px; font-weight: 800; color: #0E6BA8; letter-spacing: 0.08em; text-transform: uppercase; }
+    .phase:nth-child(2) .days { color: #A36B00; }
+    .phase:nth-child(3) .days { color: #0B1F3A; }
+    .phase h2 { font-size: 24px; line-height: 1.2; color: #0B1F3A; font-weight: 800; margin-top: 14px; min-height: 58px; }
+    .phase p { font-size: 16px; line-height: 1.48; margin-top: 16px; color: #243447; }
+    .focus { margin-top: 18px; border-top: 1px solid #DDEAF2; padding-top: 14px; }
+    .focus strong { color: #0B1F3A; font-size: 15px; display: block; margin-bottom: 7px; }
+    .focus span { font-size: 14px; line-height: 1.35; color: #4A5A68; }
+    .kpis { margin-top: 42px; display: grid; grid-template-columns: 250px 1fr 1fr 1fr; gap: 24px; align-items: start; border-top: 3px solid #DDEAF2; padding-top: 20px; }
+    .kpi-title { font-size: 20px; line-height: 1.25; color: #0B1F3A; font-weight: 800; }
+    .kpi { border-top: 2px solid #0E6BA8; padding-top: 10px; min-height: 82px; }
+    .kpi strong { display: block; color: #0B1F3A; font-size: 17px; margin-bottom: 6px; }
+    .kpi span { font-size: 14px; line-height: 1.32; color: #4A5A68; }
+    .footer { margin-top: 20px; font-size: 12px; color: #62717E; }
+  </style>
+</head>
+<body>
+  <div class="slide-container">
+    <div class="inner">
+      <div class="topline"></div>
+      <h1>Plano de execução em 90 dias</h1>
+      <div class="subtitle">A redução deve começar com duas frentes simultâneas: validação de cobrança e checklist documental/autorização, priorizando os maiores convênios, setores e motivos.</div>
+
+      <div class="timeline">
+        <div class="phase">
+          <div class="days">0–30 dias</div>
+          <h2>Mapear regras críticas</h2>
+          <p>Levantar tabelas contratuais, regras de pacote, documentos obrigatórios, validade de guia e exigências por convênio.</p>
+          <div class="focus">
+            <strong>Prioridade</strong>
+            <span>Unimed Goiânia, Ipasgo, motivo 1705, guias vencidas e documentação incompleta.</span>
+          </div>
+        </div>
+
+        <div class="phase">
+          <div class="days">31–60 dias</div>
+          <h2>Implantar travas antes do envio</h2>
+          <p>Aplicar pré-auditoria de valor, quantidade, código, pacote e checklist de guia, senha, assinatura e relatório técnico.</p>
+          <div class="focus">
+            <strong>Prioridade</strong>
+            <span>Box Quimioterapia, Salão Quimioterapia Feminino e Internação Hospital Hemolabor.</span>
+          </div>
+        </div>
+
+        <div class="phase">
+          <div class="days">61–90 dias</div>
+          <h2>Medir queda e corrigir reincidências</h2>
+          <p>Acompanhar redução por motivo, convênio, setor e item, ajustando regras quando houver repetição de glosa.</p>
+          <div class="focus">
+            <strong>Prioridade</strong>
+            <span>Top 10 motivos, medicamentos de alto custo, hemoterapia e contas sem análise pela operadora.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi-title">Indicadores de controle mensal</div>
+        <div class="kpi"><strong>% glosa/cobrado</strong><span>Medir queda geral e por convênio.</span></div>
+        <div class="kpi"><strong>Motivo 1705</strong><span>Meta inicial: reduzir 20% em 90 dias.</span></div>
+        <div class="kpi"><strong>Documentação</strong><span>Meta: reduzir 30% em 120 dias.</span></div>
+      </div>
+
+      <div class="footer">Fonte: base GLOSASBIHEMOALBOR.xls.xlsx, análise de glosas em 05/05/2026.</div>
+    </div>
+  </div>
+</body>
+</html>

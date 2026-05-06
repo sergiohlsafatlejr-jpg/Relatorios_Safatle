@@ -1,0 +1,48 @@
+RESUMO DO RECORTE DOCUMENTAÇÃO E AUTORIZAÇÃO
+Valor total glosado geral: R$ 7.987.989,24
+Valor alvo documentação/autorização: R$ 2.622.291,99
+Participação alvo no total glosado: 32,83%
+Registros alvo: 29.112
+
+Categorias alvo:
+- Documentação / comprovação: R$ 1.494.502,33; participação 18,71%; registros 12.723; recursada 88,28%
+- Autorização / guia / senha: R$ 1.127.789,66; participação 14,12%; registros 16.389; recursada 87,35%
+
+Top motivos alvo:
+- 3052 - Documentação incompleta, incorreta ou ausente: R$ 552.295,36; participação 6,91%; registros 3.452; recursada 89,99%
+- 1321 - Validade da guia expirada: R$ 492.061,53; participação 6,16%; registros 12.602; recursada 96,67%
+- 1749 - Relatório de auditoria não enviado na conta: R$ 368.934,71; participação 4,62%; registros 710; recursada 91,90%
+- 1010 - Assinatura do Titular/Responsável inexistente: R$ 251.571,43; participação 3,15%; registros 2.177; recursada 96,03%
+- 1211 - Assinatura/Carimbo do Credenciado inexistente: R$ 209.995,39; participação 2,63%; registros 2.243; recursada 98,38%
+- 1402 - Procedimento não autorizado: R$ 188.980,60; participação 2,37%; registros 1.244; recursada 88,78%
+- 1426 - Não autorizado pela auditoria médica: R$ 109.364,75; participação 1,37%; registros 718; recursada 72,39%
+- 2112 - Cobrança de medicamento incompatível com o relatório técnico.: R$ 47.317,23; participação 0,59%; registros 536; recursada 11,70%
+- 1406 - Número da Senha informado diferente do liberado: R$ 37.872,37; participação 0,47%; registros 101; recursada 77,45%
+- 1214 - Credenciado não habilitado a realizar o procedimento: R$ 33.989,71; participação 0,43%; registros 199; recursada 0,00%
+- 2012 - Cobrança de material incompatível com o relatório técnico.: R$ 33.637,22; participação 0,42%; registros 2.194; recursada 62,52%
+- 1403 - Não existe informação sobre a senha de autorização do procedimento: R$ 28.327,72; participação 0,35%; registros 26; recursada 93,07%
+- 1308 - Guia já apresentada: R$ 27.301,81; participação 0,34%; registros 8; recursada 100,00%
+- 2115 - Medicamento não autorizado: R$ 7.848,08; participação 0,10%; registros 1; recursada 100,00%
+- 1812 - Cobrança de procedimento não correlacionado ao relatório específico: R$ 7.659,15; participação 0,10%; registros 145; recursada 61,82%
+
+Top cruzamentos motivo x convênio alvo:
+- 1321 - Validade da guia expirada | Ipasgo: R$ 489.959,92; participação 6,13%; recursada 97,09%
+- 3052 - Documentação incompleta, incorreta ou ausente | Ipasgo: R$ 455.182,39; participação 5,70%; recursada 98,94%
+- 1749 - Relatório de auditoria não enviado na conta | Ipasgo: R$ 368.934,71; participação 4,62%; recursada 91,90%
+- 1010 - Assinatura do Titular/Responsável inexistente | Ipasgo: R$ 232.486,51; participação 2,91%; recursada 95,79%
+- 1211 - Assinatura/Carimbo do Credenciado inexistente | Ipasgo: R$ 209.812,91; participação 2,63%; recursada 98,47%
+- 1402 - Procedimento não autorizado | Geap: R$ 146.145,85; participação 1,83%; recursada 94,08%
+- 1426 - Não autorizado pela auditoria médica | Cassi: R$ 66.898,74; participação 0,84%; recursada 77,19%
+- 3052 - Documentação incompleta, incorreta ou ausente | Unimed Goiania: R$ 53.003,16; participação 0,66%; recursada 6,28%
+- 1426 - Não autorizado pela auditoria médica | Affego: R$ 41.890,19; participação 0,52%; recursada 64,50%
+- 1406 - Número da Senha informado diferente do liberado | Unimed Goiania: R$ 37.872,37; participação 0,47%; recursada 77,45%
+- 2112 - Cobrança de medicamento incompatível com o relatório técnico. | Unimed Goiania: R$ 34.035,43; participação 0,43%; recursada 16,27%
+- 1308 - Guia já apresentada | Ipasgo: R$ 27.301,81; participação 0,34%; recursada 100,00%
+- 1402 - Procedimento não autorizado | Unimed Goiania: R$ 26.677,79; participação 0,33%; recursada 98,40%
+- 1403 - Não existe informação sobre a senha de autorização do procedimento | Ipasgo: R$ 24.740,24; participação 0,31%; recursada 100,00%
+- 1010 - Assinatura do Titular/Responsável inexistente | Bradesco Saude S/a: R$ 18.895,46; participação 0,24%; recursada 99,87%
+- 3052 - Documentação incompleta, incorreta ou ausente | Correios: R$ 18.244,99; participação 0,23%; recursada 98,90%
+- 1214 - Credenciado não habilitado a realizar o procedimento | Geap: R$ 17.567,89; participação 0,22%; recursada 0,00%
+- 3052 - Documentação incompleta, incorreta ou ausente | Cassi: R$ 17.306,11; participação 0,22%; recursada 98,86%
+- 1214 - Credenciado não habilitado a realizar o procedimento | Unimed Goiania: R$ 14.719,50; participação 0,18%; recursada 0,00%
+- 2012 - Cobrança de material incompatível com o relatório técnico. | Correios: R$ 13.982,10; participação 0,18%; recursada 100,00%

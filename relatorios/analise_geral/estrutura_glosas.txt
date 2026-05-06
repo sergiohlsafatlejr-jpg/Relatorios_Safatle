@@ -1,0 +1,51 @@
+Arquivo: /home/ubuntu/upload/GLOSASBIHEMOALBOR.xls.xlsx
+Abas encontradas: ['GLOSAS BI HEMOLABOR']
+
+================================================================================
+Aba: GLOSAS BI HEMOLABOR
+Dimensões: 172528 linhas x 30 colunas
+Colunas: ['Ds convenio', 'Nr atendimento', 'Nr interno conta', 'Nr seq protocolo', 'Dt recebimento', 'Comp origem', 'Nr retorno', 'Ds senha', 'Ds guia', 'Nm paciente', 'Cd beneficiario', 'Dt entrada', 'Cd item convenio', 'Ds descricao', 'Qt cobrada', 'Vl cobrado unit', 'Vl cobrado', 'Qt paga', 'Vl pago unit', 'Vl total pago', 'Vl amaior', 'Qt glosa', 'Vl glosa', 'Vl glosa aceita', 'Vl glosa recursada', 'Ds motivo glosa', 'Ds setor atendimento', 'Ds protocolo', 'Ds observacao', 'Ds justificativa']
+Tipos de dados:
+Ds convenio                        str
+Nr atendimento                   int64
+Nr interno conta                 int64
+Nr seq protocolo                 int64
+Dt recebimento          datetime64[us]
+Comp origem             datetime64[us]
+Nr retorno                       int64
+Ds senha                        object
+Ds guia                         object
+Nm paciente                        str
+Cd beneficiario                 object
+Dt entrada                      object
+Cd item convenio                object
+Ds descricao                       str
+Qt cobrada                     float64
+Vl cobrado unit                 object
+Vl cobrado                     float64
+Qt paga                        float64
+Vl pago unit                   float64
+Vl total pago                  float64
+Vl amaior                       object
+Qt glosa                       float64
+Vl glosa                       float64
+Vl glosa aceita                float64
+Vl glosa recursada             float64
+Ds motivo glosa                    str
+Ds setor atendimento               str
+Ds protocolo                       str
+Ds observacao                   object
+Ds justificativa                   str
+dtype: object
+Primeiras 10 linhas:
+Ds convenio  Nr atendimento  Nr interno conta  Nr seq protocolo Dt recebimento Comp origem  Nr retorno Ds senha Ds guia                   Nm paciente Cd beneficiario          Dt entrada Cd item convenio                                                                                                       Ds descricao  Qt cobrada Vl cobrado unit  Vl cobrado  Qt paga  Vl pago unit  Vl total pago                 Vl amaior  Qt glosa  Vl glosa  Vl glosa aceita  Vl glosa recursada             Ds motivo glosa            Ds setor atendimento    Ds protocolo             Ds observacao          Ds justificativa
+     Affego         3481934           4345740             87232     2025-11-18  2025-09-19        9567  2084231 2084231  Adebar Nunes Pinheiro Junior            1603 2025-08-27 00:00:00         40601110 Procedimento Diagnóstico Em Biópsia Simples ""Imprint"" E ""Cell Block"" - Em Procedimentos De Anatomia Patológica         2.0           86.78      173.56      2.0         60.75         121.49                                 0.0     52.07            52.07                 0.0 1713 - Faturamento Inválido   Recepção - Hospital Vila Nova Exames Externos                                                    
+     Affego         3481934           4346488             87232     2025-11-18  2025-09-19        9567  2084231 2084231  Adebar Nunes Pinheiro Junior            1603 2025-08-28 00:00:00         40601110 Procedimento Diagnóstico Em Biópsia Simples ""Imprint"" E ""Cell Block"" - Em Procedimentos De Anatomia Patológica         1.0           86.78       86.78      0.0         60.75          60.75                                 1.0     26.03            26.03                 0.0 1713 - Faturamento Inválido   Recepção - Hospital Vila Nova Exames Externos                                                    
+     Affego         3481934           4345740             87232     2025-11-18  2025-09-19        9567  2084231 2084231  Adebar Nunes Pinheiro Junior            1603 2025-08-27 00:00:00         40601269                                         Coloração Especial Por Coloração - Em Procedimentos De Anatomia Patológica         2.0           43.39       86.78      2.0         30.38          60.75                                 0.0     26.03            26.03                 0.0 1713 - Faturamento Inválido   Recepção - Hospital Vila Nova Exames Externos                                                    
+     Affego         3507842           4365315             88389     2026-01-19  2025-11-24        9709  2094387 2094387 Aida Aparecida de Campos Dias           65564 2025-10-02 00:00:00         40310140                                                                                                Cultura Para Fungos         1.0              35       35.00      1.0         24.50          24.50                                 0.0     10.50            10.50                 0.0 1713 - Faturamento Inválido Recepção Hospital São Francisco Exames Externos                                                    
+     Affego         3507842           4365315             88389     2026-01-19  2025-11-24        9709  2094387 2094387 Aida Aparecida de Campos Dias           65564 2025-10-02 00:00:00         40310124                                                              Cultura Bacteriana (Em Diversos Materiais Biológicos)         1.0           35.68       35.68      1.0         24.98          24.98                                 0.0     10.70            10.70                 0.0 1713 - Faturamento Inválido Recepção Hospital São Francisco Exames Externos                                                    
+     Affego         3543127           4394098             88998     2026-02-20  2025-12-19       10062  2107642 2107642       Alaides Cardoso Valente           48725 2025-11-24 00:00:00         40301397                                                                               Bilirrubinas Total Direta E Indireta         1.0            6.13        6.13      0.0          4.29           4.29                                 1.0      1.84             1.84                 0.0 1713 - Faturamento Inválido           Recepção Lab. Coração Exames Externos                                                    
+     Affego         3543127           4394098             88998     2026-02-20  2025-12-19       10062  2107642 2107642       Alaides Cardoso Valente           48725 2025-11-24 00:00:00         40308391                                                           Proteína C Reativa, Quantitativa - Pesquisa E/Ou Dosagem         1.0           33.97       33.97      0.0         23.78          23.78                                 1.0     10.19            10.19                 0.0 1713 - Faturamento Inválido           Recepção Lab. Coração Exames Externos                                                    
+     Affego         3543127           4394098             88998     2026-02-20  2025-12-19       10062  2107642 2107642       Alaides Cardoso Valente           48725 2025-11-24 00:00:00         40302318                                                                                   Potássio - Pesquisa E/Ou Dosagem         1.0            6.13        6.13      0.0          4.29           4.29                                 1.0      1.84             1.84                 0.0 1713 - Faturamento Inválido           Recepção Lab. Coração Exames Externos                                                    
+     Affego         3543127           4394098             88998     2026-02-20  2025-12-19       10062  2107642 2107642       Alaides Cardoso Valente           48725 2025-11-24 00:00:00         40304361                                Hemograma Com Contagem De Plaquetas Ou Frações (Eritrograma, Leucograma, Plaquetas)         1.0            13.6       13.60      0.0          9.52           9.52                                 1.0      4.08             4.08                 0.0 1713 - Faturamento Inválido           Recepção Lab. Coração Exames Externos                                                    
+     Affego         3543127           4394098             88998     2026-02-20  2025-12-19       10062  2107642 2107642       Alaides Cardoso Valente           48725 2025-11-24 00:00:00         40302423                                                                                      Sódio - Pesquisa E/Ou Dosagem         1.0            6.13        6.13      0.0          4.29           4.29                                 1.0      1.84             1.84                 0.0 1713 - Faturamento Inválido           Recepção Lab. Coração Exames Externos                                                    

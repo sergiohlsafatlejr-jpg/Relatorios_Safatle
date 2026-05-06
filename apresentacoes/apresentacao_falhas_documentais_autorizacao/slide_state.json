@@ -1,0 +1,120 @@
+{
+  "project_info": {
+    "title": "Falhas documentais e de autorização em glosas",
+    "created": 1777988127.07872,
+    "last_updated": 1777988709.1586118,
+    "total_slides": 9
+  },
+  "slides": [
+    {
+      "id": "capa",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "impacto_financeiro",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "duas_frentes",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "causas_raiz",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "convenios_setores",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "controles_preventivos",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "treinamento",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "plano_acao",
+      "state": "edited",
+      "pageNum": 8
+    },
+    {
+      "id": "encerramento",
+      "state": "edited",
+      "pageNum": 9
+    }
+  ],
+  "outline": [
+    {
+      "id": "capa",
+      "title": "Falhas documentais e de autorização em glosas",
+      "summary": "Slide de abertura com o título da apresentação e subtítulo executivo sobre redução de glosas.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "impacto_financeiro",
+      "title": "O problema tem peso financeiro relevante",
+      "summary": "Apresenta o impacto financeiro do recorte, participação no total glosado e oportunidade de redução.",
+      "image_plan": "/home/ubuntu/relatorio_glosas/graficos/01_top_motivos_glosa.png - The slide discusses the top 10 reasons for glosas and their concentration, which is directly visualized in Image 1.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "duas_frentes",
+      "title": "Duas frentes concentram a falha",
+      "summary": "Compara documentação/comprovação com autorização/guia/senha em valor, participação e volume de registros.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "causas_raiz",
+      "title": "Cinco causas explicam a maior parte do risco",
+      "summary": "Mostra as causas raiz prioritárias: documentação incompleta, guia vencida, assinatura/carimbo ausente, relatório técnico e autorização insuficiente.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "convenios_setores",
+      "title": "Convênio e setor indicam onde começar",
+      "summary": "Destaca concentração no Ipasgo e nos setores de maior impacto para priorizar ações corretivas.",
+      "image_plan": "/home/ubuntu/relatorio_glosas/graficos/02_categorias_gerenciais.png - The slide discusses eliminating documentary and authorization failures, and Image 2 shows 'Documentação / comprovação' and 'Autorização / guia / senha' as significant categories of glosas.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "controles_preventivos",
+      "title": "A prevenção deve ocorrer antes do faturamento",
+      "summary": "Resume os controles preventivos essenciais para reduzir glosas evitáveis antes do envio da conta.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "treinamento",
+      "title": "Treinamento deve usar casos reais",
+      "summary": "Organiza os módulos de capacitação recomendados e os indicadores de aprendizagem por motivo de glosa.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "plano_acao",
+      "title": "R$ 524 mil de economia potencial",
+      "summary": "Apresenta a meta de redução de 20%, impacto financeiro estimado e plano de execução em 60 dias.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "encerramento",
+      "title": "Da correção reativa à prevenção",
+      "summary": "Slide final com mensagem executiva sobre padronização, barreiras preventivas e acompanhamento mensal.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    }
+  ]
+}
